@@ -1,0 +1,6 @@
+.DS_Store
+*-backups
+Logic/build/
+Logic/build_sim*/
+Logic/FATGARY_custom.jed
+Logic/sim/*.vcd

@@ -1,0 +1,93 @@
+# Fat Gary pin assignment for the ReFatGary board.
+# PLCC-84 plug pin -> XC95144XL-TQ100 pin, generated from KiCAD/ReFatGary.kicad_pcb.
+#
+# The board is the ReRamsey v2 board with the plug pins rewired, so no signal
+# sits on a global clock pin by design: all clocks are product term clocks.
+# PLCC pins 1, 17, 34, 51 are VSS and 42, 84 are VCC.
+# CPLD pins P20 and P22 are spare (on the pads of R1), P86 is not connected.
+
+# --- top row of the plug (pins 11..1, 84..75)
+NET "AM<23>" LOC = "P97";    # PLCC 11
+NET "AU<24>" LOC = "P23";    # PLCC 10
+NET "AU<25>" LOC = "P95";    # PLCC 9
+NET "nIENA" LOC = "P94";     # PLCC 8
+NET "AU<26>" LOC = "P93";    # PLCC 7
+NET "AU<27>" LOC = "P92";    # PLCC 6
+NET "AU<28>" LOC = "P27";    # PLCC 5
+NET "AU<29>" LOC = "P90";    # PLCC 4
+NET "AU<30>" LOC = "P89";    # PLCC 3
+NET "AU<31>" LOC = "P87";    # PLCC 2
+NET "nBIGZ" LOC = "P85";     # PLCC 83
+NET "XCLK" LOC = "P82";      # PLCC 82
+NET "nXCLKE" LOC = "P81";    # PLCC 81
+NET "AGCLK" LOC = "P80";     # PLCC 80
+NET "nUUDS" LOC = "P79";     # PLCC 79
+NET "nUMDS" LOC = "P78";     # PLCC 78
+NET "nLMDS" LOC = "P77";     # PLCC 77
+NET "nLLDS" LOC = "P76";     # PLCC 76
+NET "C3" LOC = "P74";        # PLCC 75
+
+# --- left side (pins 12..32)
+NET "AM<22>" LOC = "P1";     # PLCC 12
+NET "AM<21>" LOC = "P2";     # PLCC 13
+NET "AM<20>" LOC = "P6";     # PLCC 14
+NET "AM<19>" LOC = "P3";     # PLCC 15
+NET "AM<18>" LOC = "P4";     # PLCC 16
+NET "AM<17>" LOC = "P7";     # PLCC 18
+NET "AM<16>" LOC = "P8";     # PLCC 19
+NET "AL<1>" LOC = "P9";      # PLCC 20
+NET "AL<0>" LOC = "P10";     # PLCC 21
+NET "FC<2>" LOC = "P11";     # PLCC 22
+NET "FC<1>" LOC = "P12";     # PLCC 23
+NET "FC<0>" LOC = "P13";     # PLCC 24
+NET "nAS" LOC = "P14";       # PLCC 25
+NET "RW" LOC = "P15";        # PLCC 26
+NET "SIZ<0>" LOC = "P16";    # PLCC 27
+NET "SIZ<1>" LOC = "P17";    # PLCC 28
+NET "nDSACK<0>" LOC = "P99"; # PLCC 29
+NET "nDSACK<1>" LOC = "P96"; # PLCC 30
+NET "AM<13>" LOC = "P24";    # PLCC 31
+NET "AM<14>" LOC = "P18";    # PLCC 32
+
+# --- bottom row (pins 33..53)
+NET "OVL" LOC = "P19";       # PLCC 33
+NET "AM<15>" LOC = "P25";    # PLCC 35
+NET "nRESET" LOC = "P28";    # PLCC 36
+NET "ROMJP<0>" LOC = "P29";  # PLCC 37
+NET "ROMJP<1>" LOC = "P30";  # PLCC 38
+NET "nAVEC" LOC = "P32";     # PLCC 39
+NET "nBERR" LOC = "P33";     # PLCC 40
+NET "nCIIN" LOC = "P34";     # PLCC 41
+NET "CPUCLK" LOC = "P35";    # PLCC 43
+NET "nKBCLK" LOC = "P36";    # PLCC 44
+NET "nDMAC" LOC = "P37";     # PLCC 45
+NET "nCIA<1>" LOC = "P39";   # PLCC 46
+NET "nCIA<0>" LOC = "P40";   # PLCC 47
+NET "nFPU" LOC = "P41";      # PLCC 48
+NET "nSLOT" LOC = "P42";     # PLCC 49
+NET "nRTCWR" LOC = "P43";    # PLCC 50
+NET "nRTCRD" LOC = "P49";    # PLCC 52
+NET "nROMOE" LOC = "P50";    # PLCC 53
+
+# --- right side (pins 54..74)
+NET "nOECD" LOC = "P52";     # PLCC 54
+NET "LCD" LOC = "P53";       # PLCC 55
+NET "nPWRUP" LOC = "P46";    # PLCC 56
+NET "AM<12>" LOC = "P54";    # PLCC 57
+NET "nUDS" LOC = "P91";      # PLCC 58
+NET "nLDS" LOC = "P55";      # PLCC 59
+NET "nDBR" LOC = "P56";      # PLCC 60
+NET "nBLS" LOC = "P58";      # PLCC 61
+NET "nREGEN" LOC = "P59";    # PLCC 62
+NET "nRAMEN" LOC = "P60";    # PLCC 63
+NET "ECLK" LOC = "P63";      # PLCC 64
+NET "C1" LOC = "P64";        # PLCC 65
+NET "nCDAC" LOC = "P65";     # PLCC 66
+NET "C7M" LOC = "P66";       # PLCC 67
+NET "C28M" LOC = "P67";      # PLCC 68
+NET "nTEST" LOC = "P68";     # PLCC 69
+NET "CLK90" LOC = "P61";     # PLCC 70
+NET "D31" LOC = "P70";       # PLCC 71
+NET "LADR" LOC = "P71";      # PLCC 72
+NET "nSTERM" LOC = "P72";    # PLCC 73
+NET "nDS" LOC = "P73";       # PLCC 74

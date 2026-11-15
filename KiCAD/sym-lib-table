@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 0)
+  (lib (name "ReFatGary")(type "KiCad")(uri "${KIPRJMOD}/ReFatGary.kicad_sym")(options "")(descr ""))
+)
