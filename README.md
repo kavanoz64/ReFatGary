@@ -159,6 +159,11 @@ cd Logic
 ./build.sh
 ```
 
+`build.sh` runs the ISE project `ReFatGary.xise`. All synthesis and fitter
+settings are in this project file, so opening it in the ISE GUI and running
+"Implement Design" gives the same JED file. Change settings there, not in the
+script.
+
 If ISE is not installed, `build.sh` runs it in a docker image instead. Set
 `ISE_IMAGE` to choose the image (default: `ise-14-7:latest`).
 
@@ -253,7 +258,7 @@ speed jumpers leaves the ROM 120 ns.
 | Directory | Contents |
 |-----------|----------|
 | `KiCAD/` | schematic, PCB and libraries |
-| `Logic/` | gateware source, pin file, JED file, build script |
+| `Logic/` | gateware source, pin file, ISE project, JED file, build script |
 | `Logic/sim/` | testbench and simulation scripts |
 | `Docs/` | Fat Gary specification and gate array schematic |
 
