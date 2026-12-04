@@ -97,8 +97,13 @@ It measures 39.2 × 41.45 mm and is a standard 2-layer PCB:
 - 0.15 mm minimum track width and spacing;
 - 0.3 mm minimum drill, with 0.6 mm vias.
 
-There are no production files in the repository. Plot the Gerber and drill
-files from `KiCAD/ReFatGary.kicad_pcb`.
+Gerbers and drill files are in
+`KiCAD/jlcpcb/production_files/GERBER-ReFatGary.zip`. The BOM and placement
+file for JLCPCB are next to it, the unpacked Gerber files in
+`KiCAD/jlcpcb/gerber/`.
+
+`KiCAD/production/` has older files, for the board that still had RN1, R1 and
+TP1.
 
 ### Parts
 
