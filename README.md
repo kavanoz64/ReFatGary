@@ -88,9 +88,6 @@ ReRamsey v2. The differences:
   56 and 70. The +5 V pins (42 and 84) are the same.
 - Five signals have new tracks: A20, SIZ1, A13, PWRUP and CLK90. All others
   use the tracks of ReRamsey v2 with a different CPLD pin function.
-- CLK90 goes through the test pad TP1.
-- R1 is not fitted. Its pads are connected to the two spare CPLD pins P20 and
-  P22.
 
 **A ReRamsey board cannot be used as a ReFatGary, and the other way round.**
 The ground pins of one are signals of the other.
@@ -112,11 +109,8 @@ files from `KiCAD/ReFatGary.kicad_pcb`.
 | C1, C3 | 10 µF | 0805 |
 | C2 | 100 nF | 0805 |
 | C4–C7 | 100 nF | 0603 |
-| RN1 | 4.7 kΩ resistor array (JTAG) | 4×0603 |
 | IC1 | PLCC-84 plug, see below | |
-| R1 | not fitted | 0603 |
 | J1 | not fitted, for pogo pins; a 1×6 2.54 mm header also fits | |
-| TP1 | test pad on CLK90, nothing to fit | |
 
 ### The plug
 
