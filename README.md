@@ -102,9 +102,6 @@ Gerbers and drill files are in
 file for JLCPCB are next to it, the unpacked Gerber files in
 `KiCAD/jlcpcb/gerber/`.
 
-`KiCAD/production/` has older files, for the board that still had RN1, R1 and
-TP1.
-
 ### Parts
 
 | Ref | Part | Package |
